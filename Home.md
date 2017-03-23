@@ -6,4 +6,4 @@ Welcome to the Mozart wiki!
 1. `sudo pip install ipython`
 1. `sudo pip install nose`
 1. `sudo pip install --upgrade scipy`
-1. `pip install git+https://github.com/yoon-gu/Mozart.git`
+1. `sudo pip install git+https://github.com/yoon-gu/Mozart.git`
