@@ -10,3 +10,8 @@ Welcome to the Mozart wiki!
 1. `sudo pip install nose`
 1. `sudo pip install --upgrade scipy`
 1. `sudo pip install git+https://github.com/yoon-gu/Mozart.git`
+
+## For Sphinx Documentation
+1. `sudo pip install sphinx`
+1. `sudo pip install mock`
+1. `sudo pip install sphinx_rtd_theme`
