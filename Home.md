@@ -1,6 +1,7 @@
 Welcome to the Mozart wiki!
-# Set Development Envrionment
+# Set Development Environment
 ## After clean install Mac OS X Sierra
+1. Just do it. https://www.quora.com/How-do-I-turn-off-the-rootless-in-OS-X-El-Capitan-10-11
 1. Install XCode
 1. Execute XCode and agree to license
 1. Install components
